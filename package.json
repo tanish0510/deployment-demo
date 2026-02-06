@@ -1,0 +1,17 @@
+{
+  "name": "deployment-demo",
+  "version": "1.0.0",
+  "description": "Minimal demo site for hosting & deployment workshop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["demo", "express", "deployment"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

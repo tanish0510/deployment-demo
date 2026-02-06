@@ -1,0 +1,10 @@
+services:
+  app:
+    # Replace YOUR_DOCKERHUB_USERNAME with your Docker Hub username
+    # Example: myusername/deployment-demo:latest
+    image: tanish0510/deployment-demo:latest
+    container_name: deployment-demo
+    # host_port:container_port — app listens on 3000 inside container
+    ports:
+      - "13000:3000"
+    restart: unless-stopped

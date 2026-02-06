@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Lounge — Deployment Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <h1>🚀 Workshop Lounge</h1>
+      <p class="tagline">Deployment demo — everything here is live from the backend</p>
+    </header>
+
+    <section class="card mood-section">
+      <h2>How are we doing?</h2>
+      <p class="hint">Click an emoji to vote. Results update for everyone.</p>
+      <div class="mood-buttons" id="mood-buttons"></div>
+      <div class="mood-bars" id="mood-bars"></div>
+    </section>
+
+    <section class="card game-section">
+      <h2>⚡ Click frenzy</h2>
+      <p class="hint">How many clicks in 5 seconds? Submit your score and see the leaderboard.</p>
+      <div class="game-area">
+        <div class="game-status" id="game-status">Ready?</div>
+        <button type="button" class="btn-game" id="btn-start">Start</button>
+        <button type="button" class="btn-game btn-click" id="btn-click" disabled>CLICK ME!</button>
+      </div>
+      <div class="score-submit hidden" id="score-submit">
+        <input type="text" id="player-name" placeholder="Your name" maxlength="20">
+        <button type="button" id="btn-submit-score">Submit score</button>
+      </div>
+      <div class="leaderboard">
+        <h3>Leaderboard</h3>
+        <ol id="leaderboard-list"></ol>
+      </div>
+    </section>
+
+    <section class="card messages-section">
+      <h2>💬 Live message board</h2>
+      <p class="hint">Post a shout-out. Everyone sees it in real time.</p>
+      <form class="message-form" id="message-form">
+        <input type="text" id="msg-author" placeholder="Your name" maxlength="30">
+        <input type="text" id="msg-text" placeholder="Say something..." maxlength="200" required>
+        <button type="submit">Post</button>
+      </form>
+      <div class="message-list" id="message-list"></div>
+      <button type="button" class="btn-refresh" id="btn-refresh-messages">Refresh messages</button>
+    </section>
+
+    <section class="card counter-section">
+      <h2>Room vibe counter</h2>
+      <p class="hint">Classic demo: value stored on the server.</p>
+      <div class="counter-display"><span id="counter-value">—</span></div>
+      <div class="counter-actions">
+        <button type="button" id="btn-increment">+1</button>
+        <button type="button" id="btn-reset">Reset</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
